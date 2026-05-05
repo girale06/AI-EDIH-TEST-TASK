@@ -1,0 +1,6 @@
+{
+  "name": "Ismeretfájl PDF feltáró",
+  "description": "PDF dokumentumokból ismeretfát állít elő és vizualizál; a Gemini API graf generálást végzi, a háttér Pythonban fut.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
